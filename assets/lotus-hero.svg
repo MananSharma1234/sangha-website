@@ -1,0 +1,59 @@
+<svg width="740" height="520" viewBox="0 0 740 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 190) rotate(130) scale(340 260)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#D8E3D9" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 262) rotate(135) scale(240 200)">
+      <stop stop-color="#F5E1D7" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#F5E1D7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FAE7DE"/>
+      <stop offset="1" stop-color="#E5C9BE"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#CFE2D6" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#8FB5A4" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="shadow" x="-50" y="-50" width="840" height="620" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#223328" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="740" height="520" fill="url(#g1)"/>
+  <rect x="0" y="0" width="740" height="520" fill="url(#g2)"/>
+
+  <!-- water -->
+  <g opacity="0.95">
+    <ellipse cx="500" cy="350" rx="240" ry="90" fill="url(#water)"/>
+    <ellipse cx="512" cy="368" rx="190" ry="70" fill="#FFFFFF" opacity="0.20"/>
+    <ellipse cx="510" cy="380" rx="140" ry="52" fill="#FFFFFF" opacity="0.16"/>
+  </g>
+
+  <!-- lotus -->
+  <g filter="url(#shadow)">
+    <g transform="translate(260 110)">
+      <!-- back petals -->
+      <path d="M240 260c-34-52-27-112 10-158 36-45 96-68 154-62-16 62-58 128-116 170-18 13-33 22-48 50Z" fill="url(#petal)" opacity="0.85"/>
+      <path d="M0 260c34-52 27-112-10-158C-46 57-106 34-164 40c16 62 58 128 116 170 18 13 33 22 48 50Z" transform="translate(240 0) scale(-1 1)" fill="url(#petal)" opacity="0.85"/>
+
+      <!-- mid petals -->
+      <path d="M120 282c-40-66-32-140 14-198 40-50 106-76 170-68-18 74-68 150-140 198-18 12-30 20-44 68Z" fill="url(#petal)" opacity="0.95"/>
+      <path d="M120 282c40-66 32-140-14-198-40-50-106-76-170-68 18 74 68 150 140 198 18 12 30 20 44 68Z" transform="translate(240 0) scale(-1 1)" fill="url(#petal)" opacity="0.95"/>
+
+      <!-- center petal -->
+      <path d="M120 300c-20-88-8-170 38-232C182 35 214 18 240 16c-10 74-34 142-72 200-16 24-30 42-48 84Z" fill="url(#petal)"/>
+      <path d="M120 300c20-88 8-170-38-232C58 35 26 18 0 16c10 74 34 142 72 200 16 24 30 42 48 84Z" transform="translate(240 0) scale(-1 1)" fill="url(#petal)"/>
+
+      <!-- pollen -->
+      <circle cx="120" cy="210" r="30" fill="#F7D27A" opacity="0.95"/>
+      <circle cx="120" cy="210" r="16" fill="#F2B85C" opacity="0.95"/>
+      <path d="M96 210c12-12 36-12 48 0" stroke="#C78E3E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+
+      <!-- subtle outline -->
+      <path d="M120 300c-16-40-34-64-52-90-60-88-66-170-40-232 24-58 66-92 112-92s88 34 112 92c26 62 20 144-40 232-18 26-36 50-52 90Z" stroke="#E0C9BE" stroke-width="2" opacity="0.35"/>
+    </g>
+  </g>
+</svg>

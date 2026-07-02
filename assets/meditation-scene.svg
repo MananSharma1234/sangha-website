@@ -1,0 +1,37 @@
+<svg width="900" height="520" viewBox="0 0 900 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#F7F3EA"/>
+      <stop offset="0.55" stop-color="#E6EFE8"/>
+      <stop offset="1" stop-color="#D7E1DA"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 130) rotate(120) scale(260 220)">
+      <stop stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7FA28F" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4F6E5A" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#5B7A64" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2F4A38" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <rect width="900" height="520" fill="url(#sun)"/>
+
+  <path d="M0 320c140-120 250-150 370-92 104 50 172 44 252-10 86-58 162-72 278 20v292H0V320Z" fill="url(#hill1)"/>
+  <path d="M0 360c160-130 310-160 450-90 120 60 210 40 300-10 76-42 108-34 150 20v260H0V360Z" fill="url(#hill2)"/>
+
+  <!-- ground -->
+  <path d="M0 430c220-40 360-32 480-8 150 30 270 22 420-18v116H0V430Z" fill="#2F4A38" opacity="0.22"/>
+
+  <!-- meditator silhouette -->
+  <g transform="translate(520 345)" opacity="0.85">
+    <path d="M-26 72c-28 16-52 20-72 12-12-5-18-12-18-22 0-13 10-22 28-26 18-4 38-1 62 10 12-18 26-30 42-36 16 6 30 18 42 36 24-11 44-14 62-10 18 4 28 13 28 26 0 10-6 17-18 22-20 8-44 4-72-12-12 10-26 16-42 18-16-2-30-8-42-18Z" fill="#1E2A22"/>
+    <path d="M0 6c14 0 26 12 26 26S14 58 0 58-26 46-26 32  -14 6 0 6Z" fill="#1E2A22"/>
+    <path d="M0 64c30 0 56 14 56 32 0 9-7 16-18 20-12 4-24 2-38-6-14 8-26 10-38 6-11-4-18-11-18-20 0-18 26-32 56-32Z" fill="#1E2A22"/>
+  </g>
+</svg>
